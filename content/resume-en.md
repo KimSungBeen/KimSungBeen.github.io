@@ -24,7 +24,9 @@ Mobile & Systems Engineer with 6+ years of production Android experience, focuse
 ## Work Experience
 
 ### Vendys (벤디스) — `2025.05.26 ~ Present`
-- `식권대장` (Sikkwondaejang) mobile app development and maintenance.
+- **Cross-Platform Mobile Feature Delivery (Android & iOS):** Delivered and aligned core `Sikkwondaejang` features across both Android and iOS—including location-based merchant discovery (map, search, filters), delivery ordering, unified error-code handling, and auth/token-refresh stability.
+- **Shared Mobile CI/CD & Release Automation:** Architected and stabilized shared GitHub Actions and Fastlane pipelines for Android and iOS, covering branch test builds, staged store rollouts, Intel/ARM64 runner label isolation, signing automation, issue-tracker transitions, and release notifications.
+- **Payment E2E & Unit Test Automation:** Integrated end-to-end payment/cancellation tests and unit tests into CI across Android and iOS, hardening edge-case handling to catch regressions prior to release.
 
 ### TBU — `2022.01.10 ~ 2025.05.21`
 - Developed and maintained EV charging platform `elecvery` across Android, WearOS (complications, `MessageClient`/`DataClient`), and Android Auto (`MapWithContentTemplate`).
