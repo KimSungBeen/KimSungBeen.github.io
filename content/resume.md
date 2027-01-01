@@ -9,8 +9,8 @@ showReadingTime: false
 showTableOfContents: true
 ---
 
-> **프로덕트 중심 시니어 Android 엔지니어 (+ iOS · Rust 확장 역량)**  
-> 동료의 시간을 아끼는 구조 설계와 수치로 증명되는 성능 최적화에 집중합니다. Android·iOS 네이티브 프로덕트부터 Rust 기반 시스템 도구까지 병목을 끝까지 해결합니다. ([English Resume](/resume-en/))
+> **프로덕트 중심 시니어 Android 엔지니어 (+ iOS · Rust · AI-Native Engineering)**  
+> 동료의 시간을 아끼는 구조 설계와 수치로 증명되는 성능 최적화에 집중하며, AI 파이프라인 자동화와 검증 중심 AI-Native 개발 방식으로 Android·iOS 네이티브 프로덕트부터 Rust 시스템 도구까지 직접 설계·출시합니다. ([English Resume](/resume-en/))
 
 ## 👨‍💻 Work Experience
 
@@ -20,9 +20,9 @@ showTableOfContents: true
 <ul>
   <li><code>식권대장</code> 앱 개발 및 유지보수
     <ul>
-      <li><strong>Android · iOS 네이티브 양 플랫폼 직접 개발로 제품 출시 속도·동작 일관성 확보:</strong> 단일 플랫폼에 머물지 않고 식권대장 Android(Kotlin)·iOS(Swift) 네이티브 앱을 모두 직접 구현하며, 두 네이티브 앱 간 동작 편차가 잦은 핵심 플로우(위치 기반 탐색·배달 주문·인증/토큰 갱신·공통 에러 처리)의 설계 기준을 맞춰 QA 회귀 및 플랫폼 간 불일치 이슈를 구조적으로 해소</li>
-      <li><strong>네이티브 앱 공용 CI/CD 및 무중단 단계적 배포(Staged Rollout) 파이프라인 고도화:</strong> Android·iOS 배포 과정의 수동 개입과 환경 의존성 문제를 줄이기 위해 GitHub Actions·Fastlane 기반 공용 파이프라인을 정비하고, Intel/ARM64 빌드 러너 분리·서명 자동화·이슈 트래커 연동으로 릴리즈 안정성과 배포 재현성 확보</li>
-      <li><strong>결제 핵심 플로우 회귀 방지를 위한 네이티브 E2E·단위 테스트 CI 통합:</strong> 매출과 직결되는 결제·결제 취소 시나리오의 배포 전 검증 리스크를 줄이기 위해 Android·iOS 네이티브 E2E 및 단위 테스트를 CI에 통합하고, 비정상 종료·중복 처리·시스템 팝업 등 엣지 케이스를 자동 검증 체계로 편입</li>
+      <li><strong>Android · iOS 2개 네이티브 플랫폼 1인 동시 개발로 양 OS 동시 출시 및 불일치 해소:</strong> 단일 플랫폼에 머물지 않고 식권대장 Android(Kotlin)·iOS(Swift) 네이티브 앱의 핵심 플로우(위치 기반 탐색·배달 주문·인증/토큰 갱신·공통 에러 처리)를 1인이 병행 구현해 플랫폼 간 핸드오프 대기 없이 양 OS 동시 출시 및 QA 동작 불일치 이슈를 구조적으로 해소</li>
+      <li><strong>네이티브 공용 CI/CD 파이프라인 통합으로 릴리즈당 수동 개입(약 30분+)을 워크플로 1회 실행으로 단축:</strong> Android·iOS 배포의 반복 수동 작업(빌드·서명·이슈 트래커 전이·배포 공지)을 GitHub Actions·Fastlane 공용 파이프라인으로 통합하고, Intel/ARM64 빌드 러너 분리·단계적 배포(Staged Rollout) 안전장치를 구축해 배포 재현성과 릴리즈 안정성 확보</li>
+      <li><strong>핵심 결제·취소 네이티브 E2E·단위 테스트 CI 통합으로 배포 전 회귀 검증 자동화:</strong> 매출과 직결되는 결제·결제 취소·인증 핵심 시나리오를 Android·iOS 네이티브 E2E 및 단위 테스트로 자동화해 CI 파이프라인에 편입, 릴리즈 전 수동 회귀 검증 부담을 줄이고 크래시·중복 취소·시스템 팝업 등 엣지 케이스를 배포 전 사전 차단</li>
     </ul>
   </li>
 </ul>
@@ -63,6 +63,16 @@ showTableOfContents: true
 <ul>
   <li>B2B AndroidTV 앱 <code>PlayInTV</code>(LeanBack API/UI), QR 스캐너 앱 <code>씨네호텔</code>(ZXing), 웹툰 플랫폼 <code>애니툰</code> 개발 및 유지보수</li>
   <li>BLE Beacon 기반 건설현장 출퇴근 관리 앱 <code>근태도우미</code> 프로토타입 개발</li>
+</ul>
+</div>
+
+## 🤖 AI-Native Engineering
+
+<div class="resume-company-frame">
+<ul>
+  <li><strong>팀 단위 AI 개발 파이프라인 구축 (리뷰 시간 40%+ 단축):</strong> Jenkins CI에 커밋·변경 파일 기반 AI PR 제목/본문 자동 생성 파이프라인을 구축하고 <code>ktlint</code>와 연동해 팀 코드 리뷰 소요 시간을 평균 40% 이상 단축 (<a href="/posts/work/jenkins-pr-automation/">상세 글</a>)</li>
+  <li><strong>MCP 기반 장애 트리아지 워크플로 자동화:</strong> Slack Crashlytics 링크 1개로 원인 분석·Slack 댓글 공유·코드 반영 의사결정까지 연결하는 MCP 기반 트리아지 자동화 설계 (<a href="/posts/work/crashlytics-slack-triage/">상세 글</a>)</li>
+  <li><strong>AI 에이전트 + 자동 검증 게이트 기반 멀티도메인 실행력:</strong> AI 코딩 에이전트에 CI·네이티브 E2E·실기기 벤치마크·16 KB ELF 정렬 검증을 결합해, 주력 Android를 넘어 iOS 네이티브(<code>Swift</code>), Rust 모바일 SDK(<code>Retrace</code> v0.1.1), Rust 저지연 오디오 시스템(<code>DroidToMac Mic</code> Google Play Alpha)까지 프로덕션 품질로 직접 출시</li>
 </ul>
 </div>
 
@@ -108,4 +118,5 @@ showTableOfContents: true
 | Primary (Android) | `Kotlin`, `Jetpack Compose`, `Coroutines / Flow`, `Hilt`, `WorkManager`, `Clean Architecture`, `Gradle Build-Logic`, `WearOS`, `Android Auto` |
 | Native Expansion | `Swift`, `SwiftUI`, `Rust`, `JNI / C-FFI`, `Kotlin Multiplatform (KMP)`, `CoreAudio HAL`, `16 KB ELF Alignment` |
 | CI / Automation | `GitHub Actions`, `Fastlane`, `Jenkins`, `Custom Gradle Tasks`, `E2E Testing`, `MCP` |
+| AI-Native Workflow | `AI Coding Agents`, `MCP (Model Context Protocol)`, `Jenkins AI PR Automation`, `Test/Benchmark-Driven Verification` |
 | Data / Networking | `Room`, `DataStore`, `OkHttp3`, `Ktor Client`, `WebSocket` |

@@ -11,7 +11,7 @@ showTableOfContents: true
 
 ## Summary
 
-**Product-Focused Senior Android Engineer (+ iOS & Rust)** with 6+ years of production mobile experience. I focus on modular architecture, measurable performance optimization, and developer productivity—extending from native Android and iOS product engineering to low-overhead Rust SDKs and audio systems.
+**Product-Focused Senior Android Engineer (+ iOS · Rust · AI-Native Engineering)** with 6+ years of production mobile experience. I combine modular architecture, measurable performance optimization, and verification-driven AI-Native workflows to ship across native Android, native iOS, and Rust systems.
 
 - **GitHub:** [github.com/KimSungBeen](https://github.com/KimSungBeen) · **Blog:** [sbeenx.io](https://sbeenx.io) · **LinkedIn:** [linkedin.com/in/sbeen](https://www.linkedin.com/in/sbeen) · **Email:** sbeenx.io@gmail.com
 
@@ -24,9 +24,9 @@ showTableOfContents: true
 ## Work Experience
 
 ### Vendys (벤디스) — `2025.05.26 ~ Present`
-- **Dual Native Mobile Engineering (Android & iOS):** Directly engineered core `Sikkwondaejang` user flows (location-based discovery, delivery ordering, auth/token refresh, and unified error handling) across both **native Android (Kotlin)** and **native iOS (Swift)** codebases, eliminating cross-OS behavioral drift and QA friction without relying on hybrid wrappers.
-- **Shared Native CI/CD & Staged Rollout Automation:** Reduced manual release overhead and build flakiness by unifying GitHub Actions and Fastlane pipelines for native Android and iOS—implementing Intel/ARM64 runner isolation, automated signing, issue-tracker synchronization, and staged rollout safeguards.
-- **Payment Regression Prevention via Native E2E & Unit Testing:** Protected mission-critical payment and cancellation flows by integrating native Android/iOS E2E and unit test suites into CI, catching edge-case regressions (duplicate cancellations, auth crashes, system overlays) before release.
+- **Dual Native Mobile Engineering (Android & iOS, Single-Owner Parallel Delivery):** Directly engineered core `Sikkwondaejang` user flows (location-based discovery, delivery ordering, auth/token refresh, and unified error handling) across both **native Android (Kotlin)** and **native iOS (Swift)** codebases in parallel—eliminating cross-OS handoff delays and behavioral drift without hybrid wrappers.
+- **Shared Native CI/CD & Staged Rollout Automation (30m+ Manual Release → Single-Trigger Workflow):** Unified GitHub Actions and Fastlane pipelines for native Android and iOS (Intel/ARM64 runner isolation, automated signing, issue-tracker synchronization, staged rollout safeguards), reducing manual release overhead per release to a single automated workflow trigger.
+- **Payment Regression Prevention via Native E2E & Unit Testing in CI:** Automated mission-critical payment, cancellation, and auth scenarios across native Android and iOS E2E/unit suites in CI, cutting pre-release manual regression overhead and catching crashes, duplicate cancellations, and system-overlay edge cases prior to rollout.
 
 ### TBU — `2022.01.10 ~ 2025.05.21`
 - **Multi-Module Refactoring (45% Build Speedup):** Refactored `elecvery` into Clean Architecture modules (70% ownership), cutting single-file incremental build time from 3m to 1m 40s and enabling Phone/WearOS code reuse.
@@ -35,6 +35,12 @@ showTableOfContents: true
 
 ### BOXNET — `2020.05.06 ~ 2021.12.31`
 - Developed and maintained B2B Android TV (`PlayInTV`), QR scanner (`CineHotel`), webtoon platform (`Anytoon`), and BLE beacon attendance prototype.
+
+## AI-Native Engineering
+
+- **Team-Scale AI CI/CD Automation (40%+ Faster Reviews):** Built a Jenkins CI pipeline generating AI PR drafts from commit/diff context paired with `ktlint`, cutting average code review turnaround by 40%+.
+- **MCP-Powered Incident Triage Automation:** Designed a Slack + Crashlytics MCP workflow connecting a single crash link to root-cause analysis, team commentary, and fix decisions.
+- **Verification-Driven Multi-Domain Execution:** Paired AI coding agents with strict automated verification gates (CI, native E2E/unit suites, `0.88 ms` on-device benchmarks, 16 KB ELF validation) to ship production-grade native iOS (`Swift`), a Rust mobile SDK (`Retrace` v0.1.1), and a zero-allocation Rust audio engine (`DroidToMac Mic`, Google Play Alpha).
 
 ## Featured Systems & Open Source Case Studies
 
@@ -53,3 +59,4 @@ showTableOfContents: true
 - **Primary (Android):** Kotlin, Jetpack Compose, Coroutines/Flow, Hilt, WorkManager, Clean Architecture, Gradle Build-Logic, WearOS, Android Auto
 - **Native Expansion:** Swift, SwiftUI, Rust, JNI / C-FFI, Kotlin Multiplatform (KMP), CoreAudio HAL, 16 KB ELF Alignment
 - **CI & Automation:** GitHub Actions, Fastlane, Jenkins, Custom Gradle Tasks, E2E Testing, MCP
+- **AI-Native Workflow:** AI Coding Agents, MCP (Model Context Protocol), Jenkins AI PR Automation, Test/Benchmark-Driven Verification
