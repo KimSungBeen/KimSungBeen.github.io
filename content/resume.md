@@ -11,7 +11,15 @@ showTableOfContents: true
 
 ## 👨‍💻 Work Experience
 
-### TBU <span class="resume-chip">2022.01.10 ~ 현재</span>
+### 벤디스 (Vendys) <span class="resume-chip">2025.05.26 ~ 현재</span>
+
+<div class="resume-company-frame">
+<ul>
+  <li><code>식권대장</code> 앱 개발 및 유지보수</li>
+</ul>
+</div>
+
+### TBU <span class="resume-chip">2022.01.10 ~ 2025.05.21</span>
 
 <div class="resume-company-frame">
 <ul>
@@ -118,6 +126,29 @@ showTableOfContents: true
 </ul>
 </div>
 
+## 🚀 Featured Systems & Open Source
+
+### Retrace (Zero-Infra Mobile Flight Recorder SDK) <span class="resume-chip">2026 ~ 진행중</span>
+
+<div class="resume-company-frame">
+<ul>
+  <li>Android(API 21+)·iOS(13+) 크래시 직전 30초를 <code>26.3 KB</code> MP4로 기록하는 제로인프라 Rust SDK 설계·배포</li>
+  <li>네트워크 코드 <strong>0줄</strong> · Android <code>uses-permission</code> <strong>0개</strong> · Pixel 5 기준 핫패스 <strong>0.88 ms</strong> 달성</li>
+  <li>개발자 옵트인 RAM 마스킹(<code>maskAllText</code> · <code>Modifier.retraceMask()</code>)으로 디스크 기록 전 민감 정보 차단</li>
+  <li>Maven Central / SwiftPM XCFramework <code>v0.1.1</code> 배포 · <a href="/projects/retrace/">프로젝트 상세</a> · <a href="https://github.com/retrace-sdk/retrace">GitHub</a></li>
+</ul>
+</div>
+
+### DroidToMac Mic (Wireless Android-to-macOS Mic) <span class="resume-chip">2026 ~ 진행중</span>
+
+<div class="resume-company-frame">
+<ul>
+  <li>Zero-allocation Rust 오디오 엔진(<code>rtrb</code>, 20–80 ms 적응형 지터 버퍼, PLC, EMA+PI 클럭 드리프트 보정) 직접 구현</li>
+  <li>Android 16 KB ELF 정렬 JNI + macOS Universal Binary(<code>x86_64</code>+<code>arm64</code>) CoreAudio HAL 크로스플랫폼 연동</li>
+  <li>4자리 PIN 신뢰 페어링·로컬 LAN UDP 세션 게이트 구현 및 Google Play Alpha 트랙 배포 · <a href="/projects/droidtomac-mic/">프로젝트 상세</a> · <a href="https://github.com/droidtomac/droidtomac-mic">GitHub</a></li>
+</ul>
+</div>
+
 ## 🚴‍♂️ Side Projects
 
 ### 모두의 보관함 <span class="resume-chip">2025.04 ~ 진행중</span>
@@ -156,9 +187,11 @@ showTableOfContents: true
 
 | Category | Stack |
 | --- | --- |
-| Language | `Kotlin`, `Java` |
+| Language | `Kotlin`, `Java`, `Rust`, `Swift` |
+| Systems / Cross-Platform | `JNI / C-FFI`, `Kotlin Multiplatform (KMP)`, `SwiftUI`, `CoreAudio HAL`, `16 KB ELF Alignment` |
 | Architecture / Pattern | `Clean Architecture`, `MVVM` |
 | Build Configuration | `Build-Logic` |
+| CI / Automation | `Jenkins`, `GitHub Actions`, `Custom Gradle Tasks`, `MCP` |
 | DI | `Hilt` |
 | Asynchronous / Stream | `Coroutine`, `Flow`, `RxJava3` |
 | Background | `WorkManager` |

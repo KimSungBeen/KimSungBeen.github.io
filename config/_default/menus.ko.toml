@@ -11,6 +11,12 @@
   weight = 6
 
 [[main]]
+  name = "EN Resume"
+  pageRef = "resume-en"
+  title = "EN Resume"
+  weight = 7
+
+[[main]]
   identifier = "blog"
   name = "blog"
   pageRef = "posts"
